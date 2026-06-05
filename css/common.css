@@ -1,0 +1,31 @@
+:root {
+    --text-base: #111111;
+    --action-primary: #FD9222;
+    --surface-overlay-light: rgba(17, 17, 17, 0.1);
+    --action-hover: rgba(253, 146, 34, 0.1);
+}
+
+ul {
+    list-style-type: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+    padding: 0;
+    margin: 0;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+body {
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    color: var(--text-base);
+}
